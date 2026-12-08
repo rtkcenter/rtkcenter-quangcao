@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rtkcenter.pages.dev/sitemap.xml
+Sitemap: https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/sitemap.xml
