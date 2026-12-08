@@ -145,6 +145,7 @@
         <nav class="nav" aria-label="Điều hướng chính">
           <a href="#san-pham">Sản phẩm nổi bật</a>
           <a href="#tien-ich">Tiện ích miễn phí</a>
+          <a href="#kien-thuc">Bài chia sẻ</a>
           <a href="#youtube">Video thực tế</a>
           <a href="#hoi-dap">Hỏi đáp</a>
           <a href="#lien-he">Liên hệ</a>
@@ -375,8 +376,225 @@
         </div>
       </section>
 
+      <!-- Knowledge Sharing Articles -->
+      <section id="kien-thuc" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Bài chia sẻ kinh nghiệm &amp; kỹ thuật trắc địa</h2>
+              <p>
+                Tổng hợp hướng dẫn thực tế giúp xử lý nhanh lỗi đo đạc, chuyển hệ VN-2000 và chọn
+                đúng thiết bị cho công trình
+              </p>
+            </div>
+            <a
+              class="btn btn-ghost btn-sm"
+              href="https://rtkcenter.pages.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              Xem thêm công cụ trên RTK CENTER ↗
+            </a>
+          </div>
+
+          <div class="articles-grid">
+            <article class="article-card">
+              <span class="article-tag">Kinh nghiệm chọn máy</span>
+              <h3>Cách chọn máy RTK GNSS phù hợp từng địa hình công trình</h3>
+              <p class="article-summary">
+                Phân biệt nhanh nhóm máy gọn nhẹ đo đồng thoáng, máy 2 camera AR cho khu dân cư/tán
+                cây, máy laser đo điểm khuất và giải pháp LiDAR tính khối lượng.
+              </p>
+              <details class="article-details" open>
+                <summary>Hướng dẫn chọn cấu hình thực tế</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Đo địa chính, ruộng đồng, khu vực thoáng:</strong> Ưu tiên máy nhẹ,
+                      pin lâu và có sẵn radio UHF thu phát để linh hoạt làm Base hoặc Rover như
+                      <em>CHCNAV i73+</em>, <em>CHCNAV i76</em>.
+                    </li>
+                    <li>
+                      <strong>Đo ngõ hẹp, dưới tán cây, sát tường nhà:</strong> Chọn máy có tỷ lệ
+                      fix ổn định, bù nghiêng IMU và camera AR cắm mốc bằng hình ảnh như
+                      <em>CHCNAV i89</em>, <em>CHCNAV i93</em> hoặc <em>Infipax Vega R5</em>.
+                    </li>
+                    <li>
+                      <strong>Đo điểm nguy hiểm hoặc góc khuất không đặt được sào:</strong> Chọn dòng
+                      tích hợp tia laser đo xa như <em>CHCNAV i85</em> hoặc <em>Infipax Altus M8</em>.
+                    </li>
+                    <li>
+                      <strong>Khảo sát mỏ, san lấp khối lượng lớn:</strong> Tham khảo dòng tích hợp
+                      LiDAR như <em>CHCNAV ViLi i100</em>, máy quét cầm tay <em>RS7</em> hoặc
+                      <em>AlphaAir 6</em>.
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Xử lý lỗi thực địa</span>
+              <h3>Khắc phục lỗi đo CORS bị âm tọa độ Y và sai lệch cao độ H</h3>
+              <p class="article-summary">
+                3 nguyên nhân hay gặp khiến tọa độ xuất ra bị âm giá trị Y hoặc lệch hàng chục mét
+                khi đo trạm CORS và cách kiểm tra lại ngay tại hiện trường.
+              </p>
+              <details class="article-details" open>
+                <summary>Cách kiểm tra và sửa nhanh</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Kiểm tra lại Kinh tuyến trục (KTT) &amp; múi chiếu:</strong> Nếu chọn
+                      nhầm kinh tuyến trục tỉnh khác hoặc sai múi 3° (hệ số 0.9999) / 6° (0.9996),
+                      giá trị Đông (Y/E) có thể bị trừ vượt quá 500.000 m dẫn đến số âm.
+                    </li>
+                    <li>
+                      <strong>Kiểm tra thứ tự X / Y trên sổ tay:</strong> Theo chuẩn VN-2000, Bắc (N)
+                      là X còn Đông (E) là Y — nhiều phần mềm nước ngoài mặc định ngược lại (E trước,
+                      N sau).
+                    </li>
+                    <li>
+                      <strong>Độ lệch cao độ (H):</strong> Độ cao máy RTK trả về mặc định là độ cao
+                      Elipsoid; để ra cao độ thủy chuẩn cần hiệu chỉnh bằng điểm mốc khống chế tại
+                      khu vực đo hoặc mô hình Geoid phù hợp.
+                    </li>
+                  </ul>
+                  <p>
+                    Có thể đối chiếu nhanh bằng công cụ <strong>Dò KTT · Sửa đo nhầm</strong> và
+                    <strong>CORS bị âm Y, cao độ</strong> trong mục <a href="#tien-ich" style="color:var(--accent);font-weight:600;">Tiện ích miễn phí</a>.
+                  </p>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Hệ tọa độ VN-2000</span>
+              <h3>7 tham số VN-2000 và cách kiểm tra chéo lên Google Maps, AutoCAD</h3>
+              <p class="article-summary">
+                Vì sao cùng trên elipsoid WGS-84 nhưng đo không khai báo 7 tham số VN-2000 vẫn bị
+                lệch, và quy trình kiểm tra vị trí mốc lên bản đồ trước khi giao hồ sơ.
+              </p>
+              <details class="article-details">
+                <summary>Quy trình 3 bước kiểm tra chéo</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Bước 1 — Đúng kinh tuyến trục tỉnh:</strong> Chọn đúng kinh tuyến trục
+                      theo địa bàn công trình (34/63/64 tỉnh thành) trước khi lập job đo mới.
+                    </li>
+                    <li>
+                      <strong>Bước 2 — Đưa lên Google Maps kiểm tra vị trí:</strong> Sau khi đo, dùng
+                      tiện ích <em>Đổi tọa độ → Google Maps</em> để xem điểm đo có rơi đúng thửa đất,
+                      tuyến đường ngoài thực địa hay không — giúp phát hiện ngay lỗi nhầm KTT.
+                    </li>
+                    <li>
+                      <strong>Bước 3 — Xuất sang AutoCAD / Google Earth:</strong> Dùng <em>Lệnh LISP KML cho CAD</em>
+                      để chồng ranh bản vẽ CAD lên ảnh vệ tinh trước khi in ấn nghiệm thu.
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Mẹo đo hiện trường</span>
+              <h3>Kinh nghiệm đo RTK dưới tán cây và dùng bù nghiêng IMU chuẩn xác</h3>
+              <p class="article-summary">
+                Những lưu ý nhỏ khi đo khu vực bị che khuất vệ tinh, cách khởi tạo cảm biến nghiêng
+                IMU ổn định và tránh sai số ngầm từ sào carbon.
+              </p>
+              <details class="article-details">
+                <summary>Checklist thao tác thực địa</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Bật đủ hệ vệ tinh:</strong> Kích hoạt đồng thời GPS, GLONASS, BeiDou và
+                      Galileo trong phần mềm điều khiển để tăng số vệ tinh thu được dưới tán cây.
+                    </li>
+                    <li>
+                      <strong>Khởi tạo IMU đúng cách:</strong> Đi thẳng hoặc lắc nhẹ sào theo hướng
+                      dẫn trên sổ tay đến khi biểu tượng IMU báo sẵn sàng; luôn tỳ cố định đầu nhọn
+                      sào đúng tâm điểm cần lấy.
+                    </li>
+                    <li>
+                      <strong>Kiểm tra bọt thủy tròn trên sào:</strong> Khi đo thẳng đứng không dùng
+                      IMU, bọt thủy lệch tâm sẽ tạo sai số ngang vài cm dù máy vẫn báo Fix.
+                    </li>
+                    <li>
+                      <strong>Đo kiểm tra điểm gốc (Check Point):</strong> Luôn đo lại một mốc khống
+                      chế trước và sau ca đo để chắc chắn dữ liệu đồng nhất.
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Xử lý số liệu &amp; Đất đai</span>
+              <h3>Quy đổi diện tích m² sang sào, mẫu, công và kiểm tra file đo RTK</h3>
+              <p class="article-summary">
+                Tổng hợp nhanh quy ước quy đổi diện tích đất đai 3 miền Bắc – Trung – Nam và cách
+                kiểm tra tệp tọa độ xuất từ máy RTK trước khi làm biên bản.
+              </p>
+              <details class="article-details">
+                <summary>Bảng quy đổi nhanh 3 miền</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Miền Bắc:</strong> 1 sào Bắc Bộ = 360 m²; 1 mẫu = 10 sào = 3.600 m².
+                    </li>
+                    <li>
+                      <strong>Miền Trung:</strong> 1 sào Trung Bộ thường tính = 500 m²; 1 mẫu = 5.000 m².
+                    </li>
+                    <li>
+                      <strong>Miền Nam:</strong> 1 công tầm nhỏ = 1.000 m² (1 ha = 10 công); một số địa
+                      phương dùng công tầm lớn = 1.296 m² — cần ghi rõ quy ước khi lập biên bản.
+                    </li>
+                  </ul>
+                  <p>
+                    Bạn có thể tính tự động bằng công cụ <strong>Đổi m² ↔ sào, mẫu, công</strong> và
+                    <strong>Diện tích · CAD · File RTK</strong> trên RTK CENTER.
+                  </p>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Bảo quản &amp; Kiểm định</span>
+              <h3>Bảo dưỡng máy RTK sau khi đi mưa và lịch kiểm tra định kỳ</h3>
+              <p class="article-summary">
+                Cách vệ sinh đầu thu IP68, bảo quản pin dung lượng lớn và những dấu hiệu cần đưa máy
+                đi kiểm định hoặc cân chỉnh lại.
+              </p>
+              <details class="article-details">
+                <summary>Hướng dẫn bảo quản thiết bị</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Sau khi đo trời mưa hoặc môi trường bụi bùn:</strong> Lau sạch bùn đất ở
+                      ron cao su cổng sạc, khe SIM và khớp vặn đế ăng-ten trước khi cất vào thùng
+                      chống sốc.
+                    </li>
+                    <li>
+                      <strong>Bảo quản pin đúng cách:</strong> Không để pin cạn về 0% nhiều tuần liền;
+                      nếu cất kho dài ngày nên sạc khoảng 50–70% và kiểm tra lại mỗi tháng.
+                    </li>
+                    <li>
+                      <strong>Khi cần hỗ trợ kỹ thuật / sửa chữa:</strong> Liên hệ Hotline
+                      <strong>0812 581 333</strong> hoặc Zalo <strong>0868 458 693</strong> (hỗ trợ
+                      7:30 – 17:00 hàng ngày).
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- SEO FAQ -->
-      <section id="hoi-dap" class="section section-alt">
+      <section id="hoi-dap" class="section">
         <div class="container">
           <div class="section-head">
             <div>
@@ -452,6 +670,7 @@
               <li><a href="https://rtkcenter.pages.dev/" target="_blank" rel="noopener">Trang chính RTK CENTER</a></li>
               <li><a href="#san-pham">Máy RTK được hỏi nhiều</a></li>
               <li><a href="#tien-ich">Bộ tiện ích trắc địa miễn phí</a></li>
+              <li><a href="#kien-thuc">Bài chia sẻ kỹ thuật trắc địa</a></li>
             </ul>
           </div>
         </div>
