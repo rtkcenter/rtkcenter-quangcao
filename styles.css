@@ -621,6 +621,176 @@ input {
   color: var(--muted);
 }
 
+/* Comparison Table */
+.compare-box {
+  margin-top: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.compare-head {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.compare-head h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 24px;
+  text-transform: uppercase;
+}
+
+.compare-head span {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.compare-wrap {
+  overflow-x: auto;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  font-size: 14px;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.compare-table th {
+  background: var(--bg);
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare-table tbody tr:hover {
+  background: rgba(243, 244, 242, 0.6);
+}
+
+/* Instant Field Calculators */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.calc-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.calc-card h3 {
+  margin: 0 0 4px;
+  font-family: var(--display);
+  font-size: 23px;
+  line-height: 1.15;
+}
+
+.calc-card > p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.calc-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.calc-row input,
+.calc-row select,
+.calc-dms input {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-size: 14.5px;
+  font-family: inherit;
+  min-width: 0;
+}
+
+.calc-row input {
+  flex: 1;
+}
+
+.calc-unit {
+  font-size: 13.5px;
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.calc-results {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  font-size: 13.5px;
+}
+
+.calc-results div {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.calc-results strong {
+  display: block;
+  color: var(--accent);
+  font-size: 15px;
+}
+
+.calc-dms {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.calc-dms label {
+  display: grid;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.calc-note {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 12px;
+}
+
 /* Tools Grid */
 .tools-grid {
   display: grid;
@@ -651,6 +821,161 @@ input {
 .tool-card span {
   font-size: 13px;
   color: var(--muted);
+}
+
+/* YouTube Video Topic Cards */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.video-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease;
+}
+
+.video-card:hover {
+  border-color: var(--yt);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.thumb-box {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.thumb-orange {
+  background: linear-gradient(135deg, #16191d 0%, #3a1d11 55%, #e8541c 100%);
+}
+
+.thumb-dark {
+  background: linear-gradient(135deg, #111317 0%, #242b33 65%, #e8541c 100%);
+}
+
+.thumb-green {
+  background: linear-gradient(135deg, #111317 0%, #153c28 60%, #1f8a4c 100%);
+}
+
+.thumb-red {
+  background: linear-gradient(135deg, #16191d 0%, #4b1414 60%, #d6201b 100%);
+}
+
+.thumb-hook {
+  align-self: flex-start;
+  background: rgba(17, 19, 23, 0.86);
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.thumb-title {
+  font-family: var(--display);
+  font-size: 24px;
+  line-height: 1.04;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  max-width: 82%;
+}
+
+.thumb-title span {
+  color: var(--gold);
+}
+
+.thumb-play {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 40px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--yt);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.thumb-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.thumb-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb-box .thumb-hook,
+.thumb-box .thumb-title,
+.thumb-box .thumb-play {
+  position: relative;
+  z-index: 2;
+}
+
+.thumb-box .thumb-play {
+  position: absolute;
+}
+
+.video-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.video-pill {
+  align-self: flex-start;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(214, 32, 27, 0.1);
+  color: var(--yt);
+}
+
+.video-card h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.video-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.video-cta {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--yt);
 }
 
 /* Technical Knowledge Articles */
@@ -919,7 +1244,8 @@ input {
 @media (max-width: 980px) {
   .hero-grid,
   .foot-grid,
-  .articles-grid {
+  .articles-grid,
+  .calc-grid {
     grid-template-columns: 1fr;
   }
 
@@ -928,7 +1254,8 @@ input {
   }
 
   .perks,
-  .tools-grid {
+  .tools-grid,
+  .video-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -944,6 +1271,7 @@ input {
 @media (max-width: 600px) {
   .perks,
   .tools-grid,
+  .video-grid,
   .cards {
     grid-template-columns: 1fr;
   }

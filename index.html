@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="EMvWO557lJKpxQ57zGC2riOY8gDov0uA8Sntre1dWYI" />
-    <title>RTK CENTER – Máy RTK GNSS, Toàn Đạc, Thủy Bình Chính Hãng | Tìm Nhanh &amp; Báo Giá</title>
+    <title>RTK CENTER – Chia Sẻ Kiến Thức Trắc Địa, Xử Lý Lỗi RTK &amp; Tiện Ích VN-2000</title>
     <meta
       name="description"
-      content="RTK CENTER cung cấp máy RTK GNSS CHCNAV, Infipax, toàn đạc, thủy bình chính hãng cùng 17+ tiện ích trắc địa miễn phí (đổi tọa độ VN-2000, kinh tuyến trục, tính khối lượng). Giao toàn quốc, hỗ trợ kỹ thuật nhanh."
+      content="RTK CENTER chia sẻ kiến thức đo đạc thực tế, cách sửa lỗi CORS âm Y, chuyển đổi 7 tham số VN-2000, tiện ích quy đổi diện tích 3 miền miễn phí và tư vấn kỹ thuật chọn máy RTK, toàn đạc, thủy bình."
     />
     <meta
       name="keywords"
-      content="RTK CENTER, máy RTK, máy RTK CHCNAV, máy RTK Infipax, máy toàn đạc, máy thủy bình, đổi tọa độ VN-2000, kinh tuyến trục, tiện ích trắc địa"
+      content="RTK CENTER, chia sẻ kiến thức trắc địa, sửa lỗi CORS âm Y, đổi tọa độ VN-2000, kinh tuyến trục, tư vấn máy RTK, CHCNAV, Infipax, tiện ích trắc địa"
     />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
     <link rel="canonical" href="https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/" />
@@ -22,11 +22,11 @@
     <meta property="og:site_name" content="RTK CENTER" />
     <meta
       property="og:title"
-      content="RTK CENTER – Máy RTK GNSS, Toàn Đạc, Thủy Bình Chính Hãng"
+      content="RTK CENTER – Chia Sẻ Kiến Thức Trắc Địa &amp; Tiện Ích VN-2000 Miễn Phí"
     />
     <meta
       property="og:description"
-      content="Đo nhanh, fix chuẩn, làm là có số. 144+ thiết bị trắc địa từ 31 thương hiệu và bộ tiện ích VN-2000 miễn phí. Hotline 0812 581 333 · Zalo 0868 458 693."
+      content="Tổng hợp bài hướng dẫn đo RTK thực địa, xử lý lỗi CORS, tiện ích tính toán trắc địa miễn phí và tư vấn cấu hình thiết bị khi cần tham khảo."
     />
     <meta property="og:url" content="https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/" />
 
@@ -34,11 +34,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="RTK CENTER – Máy RTK GNSS, Toàn Đạc, Thủy Bình Chính Hãng"
+      content="RTK CENTER – Chia Sẻ Kiến Thức Trắc Địa &amp; Tiện Ích Miễn Phí"
     />
     <meta
       name="twitter:description"
-      content="Tìm nhanh máy RTK CHCNAV, Infipax, toàn đạc, thủy bình và tiện ích trắc địa miễn phí tại RTK CENTER."
+      content="Chia sẻ kinh nghiệm đo đạc, sửa lỗi RTK, công cụ VN-2000 miễn phí và tư vấn kỹ thuật tại RTK CENTER."
     />
 
     <!-- Fonts matching RTK CENTER -->
@@ -48,6 +48,7 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
 
     <!-- Structured Data for Google Search Rich Results -->
@@ -56,13 +57,19 @@
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": ["Organization", "LocalBusiness"],
+            "@type": "WebSite",
+            "@id": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/#website",
+            "url": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/",
+            "name": "RTK CENTER",
+            "description": "Nền tảng chia sẻ kiến thức đo đạc trắc địa, xử lý lỗi GNSS RTK, tiện ích chuyển đổi tọa độ VN-2000 miễn phí và hỗ trợ tư vấn kỹ thuật.",
+            "inLanguage": "vi"
+          },
+          {
+            "@type": "Organization",
             "@id": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/#organization",
             "name": "RTK CENTER",
-            "description": "Đơn vị cung cấp, cho thuê, sửa chữa và hỗ trợ kỹ thuật thiết bị trắc địa: máy GNSS RTK, toàn đạc điện tử, thủy bình, UAV LiDAR, máy đo sâu.",
             "url": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/",
             "telephone": "+84812581333",
-            "openingHours": "Mo-Su 07:30-17:00",
             "sameAs": [
               "https://rtkcenter.pages.dev/",
               "https://www.youtube.com/@RTKVNChannel",
@@ -74,42 +81,44 @@
             }
           },
           {
-            "@type": "WebSite",
-            "@id": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/#website",
-            "url": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/",
-            "name": "RTK CENTER",
-            "inLanguage": "vi",
-            "publisher": {
-              "@id": "https://rtkcenter-quangcao.thietbitracdiatoanquoc.workers.dev/#organization"
-            }
-          },
-          {
             "@type": "FAQPage",
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "RTK CENTER cung cấp những thiết bị trắc địa nào?",
+                "name": "RTK CENTER chia sẻ những nội dung và tiện ích trắc địa nào?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "RTK CENTER cung cấp 144+ thiết bị từ 31 thương hiệu gồm máy GNSS RTK (CHCNAV, Infipax), LiDAR SLAM và LiDAR gắn drone, máy đo sâu, toàn đạc, thủy bình và phụ kiện trắc địa chính hãng."
+                  "text": "RTK CENTER chia sẻ kinh nghiệm đo GNSS RTK ngoài thực địa, cách khắc phục lỗi CORS bị âm tọa độ Y hoặc lệch cao độ, hướng dẫn 7 tham số VN-2000, kèm các công cụ miễn phí như quy đổi m² sang sào/mẫu/công, đổi độ thập phân sang độ phút giây và lệnh LISP CAD."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Liên hệ báo giá và tư vấn kỹ thuật RTK CENTER qua kênh nào nhanh chóng?",
+                "name": "Liên hệ hỏi tư vấn kỹ thuật hoặc tham khảo cấu hình máy RTK CENTER qua đâu?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Bạn có thể gọi trực tiếp Hotline 0812 581 333 hoặc nhắn Zalo 0868 458 693 để được báo giá nhanh và hướng dẫn kỹ thuật hiện trường."
+                  "text": "Bạn có thể gọi Hotline 0812 581 333 hoặc nhắn Zalo 0868 458 693 (7:30 – 17:00 hàng ngày) để trao đổi kỹ thuật đo đạc và tham khảo cấu hình thiết bị phù hợp địa hình công trình."
                 }
               },
               {
                 "@type": "Question",
-                "name": "RTK CENTER có hỗ trợ công cụ đổi tọa độ VN-2000 miễn phí không?",
+                "name": "Các tiện ích và bài hướng dẫn trên RTK CENTER có miễn phí không?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Có. RTK CENTER cung cấp miễn phí bộ tiện ích trắc địa gồm 7 tham số VN-2000, kinh tuyến trục 34/63/64 tỉnh, đổi tọa độ sang Google Maps, tính khối lượng nhanh, xử lý CAD và lệnh LISP KML."
+                  "text": "Có. Toàn bộ bài chia sẻ kinh nghiệm, công cụ quy đổi trực tuyến và bộ tiện ích trên RTK CENTER đều mở miễn phí, vào thẳng trang không cần đăng ký hay xác nhận cookie."
                 }
               }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "name": "Thiết bị GNSS RTK và LiDAR tham khảo tại RTK CENTER",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "CHCNAV i93" },
+              { "@type": "ListItem", "position": 2, "name": "CHCNAV i89" },
+              { "@type": "ListItem", "position": 3, "name": "CHCNAV i85" },
+              { "@type": "ListItem", "position": 4, "name": "Infipax Altus M8" },
+              { "@type": "ListItem", "position": 5, "name": "CHCNAV ViLi i100" },
+              { "@type": "ListItem", "position": 6, "name": "CHCNAV i73+" }
             ]
           }
         ]
@@ -120,9 +129,9 @@
     <!-- Top Hotline Bar -->
     <div class="util">
       <div class="container util-inner">
-        <span>✦ RTK CENTER Chính Hãng · Giao toàn quốc · Hướng dẫn kỹ thuật &amp; xử lý lỗi đo đạc</span>
+        <span>✦ RTK CENTER · Chia sẻ kiến thức đo đạc, xử lý lỗi thực địa &amp; tiện ích miễn phí</span>
         <div class="util-contacts">
-          <a href="tel:0812581333">Hotline: 0812 581 333</a>
+          <a href="tel:0812581333">Hỗ trợ kỹ thuật: 0812 581 333</a>
           <a href="https://zalo.me/0868458693" target="_blank" rel="noopener">Zalo: 0868 458 693</a>
         </div>
       </div>
@@ -143,16 +152,16 @@
         </a>
 
         <nav class="nav" aria-label="Điều hướng chính">
-          <a href="#san-pham">Sản phẩm nổi bật</a>
-          <a href="#tien-ich">Tiện ích miễn phí</a>
           <a href="#kien-thuc">Bài chia sẻ</a>
+          <a href="#tien-ich">Tiện ích miễn phí</a>
           <a href="#youtube">Video thực tế</a>
+          <a href="#san-pham">Tham khảo máy</a>
           <a href="#hoi-dap">Hỏi đáp</a>
           <a href="#lien-he">Liên hệ</a>
         </nav>
 
         <button type="button" class="header-cta" data-open-quote>
-          Nhận tư vấn / báo giá
+          Hỏi tư vấn kỹ thuật
         </button>
       </div>
     </header>
@@ -171,19 +180,19 @@
     </nav>
 
     <main id="top">
-      <!-- Promotional / Ad-Ready Hero -->
+      <!-- Knowledge-First Hero -->
       <section class="hero">
         <div class="container">
           <div class="hero-grid">
             <div>
-              <span class="eyebrow">RTK CENTER · Chính hãng · Truy cập nhanh không giới hạn</span>
+              <span class="eyebrow">RTK CENTER · Chia sẻ kiến thức &amp; tiện ích trắc địa miễn phí</span>
               <h1>
-                <span>RTK CENTER</span> — Đo nhanh, fix chuẩn, làm là có số
+                <span>RTK CENTER</span> — Chia sẻ kiến thức &amp; xử lý lỗi đo đạc thực tế
               </h1>
               <p class="hero-desc">
-                Cổng tìm kiếm nhanh của <strong>RTK CENTER</strong>: máy GNSS RTK, toàn đạc, thủy
-                bình, LiDAR chính hãng và bộ tiện ích trắc địa miễn phí (VN-2000, kinh tuyến trục,
-                CAD). Vào thẳng trang, xem thông số và nhận báo giá ngay không cần bước xác nhận.
+                Tổng hợp kinh nghiệm đo GNSS RTK ngoài công trường, hướng dẫn sửa lỗi CORS/VN-2000,
+                bộ công cụ tính toán trắc địa miễn phí và hỗ trợ tư vấn chọn cấu hình máy khi anh em
+                kỹ thuật cần tham khảo. Vào thẳng trang, không hỏi quyền hay đăng ký.
               </p>
 
               <!-- Instant Search -->
@@ -191,30 +200,23 @@
                 <input
                   id="quick-search-input"
                   type="search"
-                  placeholder="Tìm nhanh máy hoặc công cụ... (VD: i93, i89, Altus M8, VN-2000)"
-                  aria-label="Tìm nhanh máy RTK hoặc tiện ích trắc địa"
+                  placeholder="Tìm nhanh tiện ích, lỗi đo hoặc dòng máy... (VD: VN-2000, CORS, i89)"
+                  aria-label="Tìm nhanh tiện ích hoặc thiết bị tham khảo"
                 />
                 <button type="submit">Tìm nhanh</button>
               </form>
 
               <div class="quick-chips" aria-label="Từ khóa tìm nhanh">
-                <button type="button" class="chip" data-query="CHCNAV">Máy RTK CHCNAV</button>
-                <button type="button" class="chip" data-query="Infipax">Máy RTK Infipax</button>
-                <button type="button" class="chip" data-query="LiDAR">LiDAR / Đo sâu</button>
                 <button type="button" class="chip" data-query="VN-2000">Đổi tọa độ VN-2000</button>
+                <button type="button" class="chip" data-query="CORS">Sửa lỗi CORS</button>
+                <button type="button" class="chip" data-query="CHCNAV">Tham khảo CHCNAV</button>
+                <button type="button" class="chip" data-query="Infipax">Tham khảo Infipax</button>
                 <button type="button" class="chip" data-query="">Xem tất cả</button>
               </div>
 
               <div class="hero-actions">
-                <a class="btn btn-main" href="tel:0812581333">Gọi ngay 0812 581 333</a>
-                <a
-                  class="btn btn-ok"
-                  href="https://zalo.me/0868458693"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Nhắn Zalo báo giá
-                </a>
+                <a class="btn btn-main" href="#kien-thuc">Đọc bài chia sẻ thực tế</a>
+                <a class="btn btn-ok" href="#tien-ich">Dùng tiện ích miễn phí</a>
                 <a
                   class="btn btn-ghost"
                   href="https://rtkcenter.pages.dev/"
@@ -235,59 +237,59 @@
 
               <div class="stats">
                 <div>
-                  <b>144+</b>
-                  <span>Sản phẩm &amp; phụ kiện</span>
-                </div>
-                <div>
-                  <b>31</b>
-                  <span>Thương hiệu trắc địa</span>
+                  <b>6+</b>
+                  <span>Cẩm nang xử lý lỗi thực địa</span>
                 </div>
                 <div>
                   <b>17+</b>
-                  <span>Tiện ích miễn phí</span>
+                  <span>Tiện ích trắc địa miễn phí</span>
+                </div>
+                <div>
+                  <b>144+</b>
+                  <span>Thiết bị để tham khảo thông số</span>
                 </div>
               </div>
             </div>
 
-            <!-- Right Ad Spotlight -->
-            <aside class="promo-card" aria-label="Ưu đãi và hỗ trợ tại RTK CENTER">
-              <span class="promo-badge">Ưu đãi &amp; Hỗ trợ trực tiếp</span>
-              <h2>Báo giá nhanh máy RTK chính hãng</h2>
+            <!-- Right Knowledge & Consultation Spotlight -->
+            <aside class="promo-card" aria-label="Cẩm nang và tư vấn kỹ thuật tại RTK CENTER">
+              <span class="promo-badge">Cẩm nang &amp; Hỗ trợ kỹ thuật</span>
+              <h2>Hỏi đáp xử lý lỗi &amp; tư vấn cấu hình máy</h2>
               <p>
-                Tư vấn đúng nhu cầu đo thực tế: đo dưới tán cây, đo không cần base (PointSky), đo
-                laser hay quét LiDAR 3D.
+                Ưu tiên chia sẻ kiến thức đo đạc thực tế và công cụ tính toán miễn phí; tư vấn chọn
+                máy phù hợp địa hình công trình khi bạn cần góp ý.
               </p>
               <ul class="promo-list">
-                <li>Thiết bị chính hãng — bảo hành theo chính sách nhà cung cấp</li>
-                <li>Giao hàng toàn quốc, đóng gói chống sốc an toàn</li>
-                <li>Hướng dẫn sử dụng &amp; xử lý lỗi đo đạc miễn phí</li>
-                <li>Tặng kèm quyền dùng trọn bộ tiện ích trắc địa trực tuyến</li>
+                <li>Hướng dẫn xử lý lỗi CORS âm Y, lệch cao độ, nhầm kinh tuyến trục</li>
+                <li>Tiện ích quy đổi m² ↔ sào/mẫu/công và độ° phút' giây" dùng ngay</li>
+                <li>Video test máy dưới tán cây, đo laser thực tế trên @RTKVNChannel</li>
+                <li>Tư vấn kỹ thuật chọn máy đúng nhu cầu thực tế — không ép mua</li>
               </ul>
               <div class="promo-card-actions">
-                <button type="button" class="btn btn-main" data-open-quote>
-                  Nhận báo giá ưu đãi hôm nay
-                </button>
+                <a class="btn btn-main" href="#kien-thuc">
+                  Xem 6 bài hướng dẫn chi tiết
+                </a>
                 <a
                   class="btn btn-ghost"
-                  href="https://rtkcenter.pages.dev/"
+                  href="https://zalo.me/0868458693"
                   target="_blank"
                   rel="noopener"
                 >
-                  Xem đủ 144+ máy trên trang chính ↗
+                  Nhắn Zalo hỏi kỹ thuật viên (0868 458 693)
                 </a>
               </div>
             </aside>
           </div>
 
-          <!-- 4 Service Commitments -->
+          <!-- 4 Core Values -->
           <div class="perks">
             <div class="perk">
-              <b>Thiết bị chính hãng</b>
-              <span>Bảo hành theo chính sách nhà cung cấp</span>
+              <b>Chia sẻ kinh nghiệm thực tế</b>
+              <span>Tổng hợp từ quá trình đo đạc ngoài công trường</span>
             </div>
             <div class="perk">
-              <b>Giao toàn quốc</b>
-              <span>Đóng gói chống sốc, nhận máy kiểm tra</span>
+              <b>Tiện ích mở miễn phí</b>
+              <span>Vào dùng thẳng không cần đăng ký hay hỏi quyền</span>
             </div>
             <div class="perk">
               <b>Hướng dẫn, xử lý lỗi</b>
@@ -295,96 +297,21 @@
             </div>
             <div class="perk">
               <b>Tư vấn chọn máy</b>
-              <span>Hướng dẫn sử dụng và chuyển giao miễn phí</span>
+              <span>Góp ý cấu hình theo địa hình và hỗ trợ sử dụng</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Featured Equipment -->
-      <section id="san-pham" class="section">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Máy RTK &amp; Thiết bị được hỏi nhiều</h2>
-              <p id="result-count">14 thiết bị phù hợp</p>
-            </div>
-            <div class="filter-tabs" role="tablist" aria-label="Lọc theo hãng và dòng máy">
-              <button type="button" class="chip active" data-filter="all">Tất cả</button>
-              <button type="button" class="chip" data-filter="chcnav">CHCNAV</button>
-              <button type="button" class="chip" data-filter="infipax">Infipax</button>
-              <button type="button" class="chip" data-filter="lidar">LiDAR &amp; Đo sâu</button>
-            </div>
-          </div>
-
-          <div id="product-grid" class="cards"></div>
-        </div>
-      </section>
-
-      <!-- Free Surveying Utilities -->
-      <section id="tien-ich" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Tiện ích trắc địa miễn phí trên RTK CENTER</h2>
-              <p>Truy cập trực tiếp vào bộ công cụ hỗ trợ đo đạc, tính toán và xử lý bản vẽ CAD</p>
-            </div>
-            <a
-              class="btn btn-main btn-sm"
-              href="https://rtkcenter.pages.dev/"
-              target="_blank"
-              rel="noopener"
-            >
-              Mở toàn bộ tiện ích ↗
-            </a>
-          </div>
-
-          <div id="utility-grid" class="tools-grid"></div>
-        </div>
-      </section>
-
-      <!-- YouTube Field Tests -->
-      <section id="youtube" class="section">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Xem máy đo thực tế trước khi mua (@RTKVNChannel)</h2>
-              <p>
-                Kiểm chứng khả năng fix RTK dưới tán cây, đo laser, đo nghiêng IMU và hướng dẫn xử
-                lý lỗi đo đạc thực tế.
-              </p>
-            </div>
-            <div class="hero-actions" style="margin:0">
-              <a
-                class="btn btn-yt"
-                href="https://www.youtube.com/@RTKVNChannel/videos"
-                target="_blank"
-                rel="noopener"
-              >
-                ▶ Video test máy thực tế
-              </a>
-              <a
-                class="btn btn-ghost"
-                href="https://www.youtube.com/@RTKVNChannel/shorts"
-                target="_blank"
-                rel="noopener"
-              >
-                Xem Shorts nhanh
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Knowledge Sharing Articles -->
-      <section id="kien-thuc" class="section section-alt">
+      <!-- 1. Knowledge Sharing Articles (Primary Focus) -->
+      <section id="kien-thuc" class="section">
         <div class="container">
           <div class="section-head">
             <div>
               <h2>Bài chia sẻ kinh nghiệm &amp; kỹ thuật trắc địa</h2>
               <p>
                 Tổng hợp hướng dẫn thực tế giúp xử lý nhanh lỗi đo đạc, chuyển hệ VN-2000 và chọn
-                đúng thiết bị cho công trình
+                đúng cấu hình thiết bị cho công trình
               </p>
             </div>
             <a
@@ -393,46 +320,11 @@
               target="_blank"
               rel="noopener"
             >
-              Xem thêm công cụ trên RTK CENTER ↗
+              Xem thêm bài trên trang chính ↗
             </a>
           </div>
 
           <div class="articles-grid">
-            <article class="article-card">
-              <span class="article-tag">Kinh nghiệm chọn máy</span>
-              <h3>Cách chọn máy RTK GNSS phù hợp từng địa hình công trình</h3>
-              <p class="article-summary">
-                Phân biệt nhanh nhóm máy gọn nhẹ đo đồng thoáng, máy 2 camera AR cho khu dân cư/tán
-                cây, máy laser đo điểm khuất và giải pháp LiDAR tính khối lượng.
-              </p>
-              <details class="article-details" open>
-                <summary>Hướng dẫn chọn cấu hình thực tế</summary>
-                <div class="article-body">
-                  <ul>
-                    <li>
-                      <strong>Đo địa chính, ruộng đồng, khu vực thoáng:</strong> Ưu tiên máy nhẹ,
-                      pin lâu và có sẵn radio UHF thu phát để linh hoạt làm Base hoặc Rover như
-                      <em>CHCNAV i73+</em>, <em>CHCNAV i76</em>.
-                    </li>
-                    <li>
-                      <strong>Đo ngõ hẹp, dưới tán cây, sát tường nhà:</strong> Chọn máy có tỷ lệ
-                      fix ổn định, bù nghiêng IMU và camera AR cắm mốc bằng hình ảnh như
-                      <em>CHCNAV i89</em>, <em>CHCNAV i93</em> hoặc <em>Infipax Vega R5</em>.
-                    </li>
-                    <li>
-                      <strong>Đo điểm nguy hiểm hoặc góc khuất không đặt được sào:</strong> Chọn dòng
-                      tích hợp tia laser đo xa như <em>CHCNAV i85</em> hoặc <em>Infipax Altus M8</em>.
-                    </li>
-                    <li>
-                      <strong>Khảo sát mỏ, san lấp khối lượng lớn:</strong> Tham khảo dòng tích hợp
-                      LiDAR như <em>CHCNAV ViLi i100</em>, máy quét cầm tay <em>RS7</em> hoặc
-                      <em>AlphaAir 6</em>.
-                    </li>
-                  </ul>
-                </div>
-              </details>
-            </article>
-
             <article class="article-card">
               <span class="article-tag">Xử lý lỗi thực địa</span>
               <h3>Khắc phục lỗi đo CORS bị âm tọa độ Y và sai lệch cao độ H</h3>
@@ -464,6 +356,41 @@
                     Có thể đối chiếu nhanh bằng công cụ <strong>Dò KTT · Sửa đo nhầm</strong> và
                     <strong>CORS bị âm Y, cao độ</strong> trong mục <a href="#tien-ich" style="color:var(--accent);font-weight:600;">Tiện ích miễn phí</a>.
                   </p>
+                </div>
+              </details>
+            </article>
+
+            <article class="article-card">
+              <span class="article-tag">Kinh nghiệm chọn máy</span>
+              <h3>Cách chọn cấu hình máy RTK GNSS phù hợp từng địa hình</h3>
+              <p class="article-summary">
+                Phân biệt nhanh nhóm máy gọn nhẹ đo đồng thoáng, máy 2 camera AR cho khu dân cư/tán
+                cây, máy laser đo điểm khuất và giải pháp LiDAR tính khối lượng.
+              </p>
+              <details class="article-details" open>
+                <summary>Gợi ý chọn cấu hình theo địa hình</summary>
+                <div class="article-body">
+                  <ul>
+                    <li>
+                      <strong>Đo địa chính, ruộng đồng, khu vực thoáng:</strong> Ưu tiên máy nhẹ,
+                      pin lâu và có sẵn radio UHF thu phát để linh hoạt làm Base hoặc Rover như
+                      <em>CHCNAV i73+</em>, <em>CHCNAV i76</em>.
+                    </li>
+                    <li>
+                      <strong>Đo ngõ hẹp, dưới tán cây, sát tường nhà:</strong> Chọn máy có tỷ lệ
+                      fix ổn định, bù nghiêng IMU và camera AR cắm mốc bằng hình ảnh như
+                      <em>CHCNAV i89</em>, <em>CHCNAV i93</em> hoặc <em>Infipax Vega R5</em>.
+                    </li>
+                    <li>
+                      <strong>Đo điểm nguy hiểm hoặc góc khuất không đặt được sào:</strong> Chọn dòng
+                      tích hợp tia laser đo xa như <em>CHCNAV i85</em> hoặc <em>Infipax Altus M8</em>.
+                    </li>
+                    <li>
+                      <strong>Khảo sát mỏ, san lấp khối lượng lớn:</strong> Tham khảo dòng tích hợp
+                      LiDAR như <em>CHCNAV ViLi i100</em>, máy quét cầm tay <em>RS7</em> hoặc
+                      <em>AlphaAir 6</em>.
+                    </li>
+                  </ul>
                 </div>
               </details>
             </article>
@@ -553,8 +480,8 @@
                     </li>
                   </ul>
                   <p>
-                    Bạn có thể tính tự động bằng công cụ <strong>Đổi m² ↔ sào, mẫu, công</strong> và
-                    <strong>Diện tích · CAD · File RTK</strong> trên RTK CENTER.
+                    Bạn có thể tính tự động ngay ở khung <strong>Quy đổi nhanh m² ↔ Sào, Mẫu, Công</strong>
+                    bên dưới.
                   </p>
                 </div>
               </details>
@@ -564,8 +491,8 @@
               <span class="article-tag">Bảo quản &amp; Kiểm định</span>
               <h3>Bảo dưỡng máy RTK sau khi đi mưa và lịch kiểm tra định kỳ</h3>
               <p class="article-summary">
-                Cách vệ sinh đầu thu IP68, bảo quản pin dung lượng lớn và những dấu hiệu cần đưa máy
-                đi kiểm định hoặc cân chỉnh lại.
+                Cách vệ sinh đầu thu IP68, bảo quản pin dung lượng lớn và những dấu hiệu cần kiểm tra
+                lại độ chuẩn của thiết bị.
               </p>
               <details class="article-details">
                 <summary>Hướng dẫn bảo quản thiết bị</summary>
@@ -581,8 +508,8 @@
                       nếu cất kho dài ngày nên sạc khoảng 50–70% và kiểm tra lại mỗi tháng.
                     </li>
                     <li>
-                      <strong>Khi cần hỗ trợ kỹ thuật / sửa chữa:</strong> Liên hệ Hotline
-                      <strong>0812 581 333</strong> hoặc Zalo <strong>0868 458 693</strong> (hỗ trợ
+                      <strong>Khi cần hỏi kỹ thuật hoặc xử lý lỗi:</strong> Nhắn Zalo
+                      <strong>0868 458 693</strong> hoặc gọi <strong>0812 581 333</strong> (hỗ trợ
                       7:30 – 17:00 hàng ngày).
                     </li>
                   </ul>
@@ -593,39 +520,242 @@
         </div>
       </section>
 
-      <!-- SEO FAQ -->
+      <!-- 2. Free Surveying Utilities & Live Calculators -->
+      <section id="tien-ich" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Tiện ích trắc địa &amp; công cụ tính nhanh miễn phí</h2>
+              <p>Dùng ngay công cụ quy đổi trực tiếp bên dưới hoặc mở đủ 17+ tiện ích trên trang chính</p>
+            </div>
+            <a
+              class="btn btn-main btn-sm"
+              href="https://rtkcenter.pages.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              Mở toàn bộ tiện ích ↗
+            </a>
+          </div>
+
+          <!-- Instant Field Calculators (Zero cookies, client-side only) -->
+          <div class="calc-grid">
+            <div class="calc-card">
+              <h3>Quy đổi nhanh m² ↔ Sào, Mẫu, Công (3 miền)</h3>
+              <p>Nhập diện tích bất kỳ để quy đổi trực tiếp phục vụ kiểm tra hồ sơ đo đạc:</p>
+              <div class="calc-row">
+                <input
+                  id="area-input"
+                  type="number"
+                  step="any"
+                  min="0"
+                  value="1000"
+                  aria-label="Giá trị diện tích"
+                />
+                <select id="area-unit" aria-label="Đơn vị diện tích đầu vào">
+                  <option value="1">m²</option>
+                  <option value="10000">ha (hecta)</option>
+                  <option value="360">Sào Bắc Bộ (360 m²)</option>
+                  <option value="500">Sào Trung Bộ (500 m²)</option>
+                  <option value="1000">Công tầm nhỏ (1.000 m²)</option>
+                  <option value="1296">Công tầm lớn (1.296 m²)</option>
+                </select>
+              </div>
+              <div id="area-results" class="calc-results"></div>
+            </div>
+
+            <div class="calc-card">
+              <h3>Đổi nhanh Độ thập phân ↔ Độ° Phút' Giây"</h3>
+              <p>Hỗ trợ kiểm tra nhanh kinh tuyến trục hoặc tọa độ góc trên sổ tay đo đạc:</p>
+              <div class="calc-row">
+                <input
+                  id="dd-input"
+                  type="number"
+                  step="any"
+                  value="105.75"
+                  aria-label="Độ thập phân"
+                  placeholder="VD: 105.75"
+                />
+                <span class="calc-unit">Độ thập phân (°)</span>
+              </div>
+              <div class="calc-dms">
+                <label>
+                  <span>Độ (°)</span>
+                  <input id="dms-deg" type="number" step="1" value="105" />
+                </label>
+                <label>
+                  <span>Phút (')</span>
+                  <input id="dms-min" type="number" step="1" min="0" max="59" value="45" />
+                </label>
+                <label>
+                  <span>Giây (")</span>
+                  <input id="dms-sec" type="number" step="0.01" min="0" max="59.9999" value="0" />
+                </label>
+              </div>
+              <p id="dms-preview" class="calc-note">105.750000° = 105° 45' 00.00"</p>
+            </div>
+          </div>
+
+          <div id="utility-grid" class="tools-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. YouTube Field Tests & Channel Growth -->
+      <section id="youtube" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Video hướng dẫn &amp; test máy thực tế (@RTKVNChannel)</h2>
+              <p>
+                Xem trực quan trên kênh <strong>RTK VN Channel</strong>: thiết lập LandStar 8, sửa
+                lỗi CORS VN-2000, chuyển điểm AutoCAD và test máy ngoài thực địa.
+              </p>
+            </div>
+            <div class="hero-actions" style="margin:0">
+              <a
+                class="btn btn-yt"
+                href="https://www.youtube.com/@RTKVNChannel?sub_confirmation=1"
+                target="_blank"
+                rel="noopener"
+              >
+                ▶ Đăng ký kênh @RTKVNChannel
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="https://www.youtube.com/@RTKVNChannel/videos"
+                target="_blank"
+                rel="noopener"
+              >
+                Xem tất cả video
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="https://www.youtube.com/@RTKVNChannel/shorts"
+                target="_blank"
+                rel="noopener"
+              >
+                Xem Shorts nhanh
+              </a>
+            </div>
+          </div>
+
+          <div id="video-grid" class="video-grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. Equipment Reference & Technical Consultation -->
+      <section id="san-pham" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Tham khảo thông số &amp; tư vấn chọn máy RTK</h2>
+              <p id="result-count">14 thiết bị tham khảo — lọc theo hãng hoặc nhu cầu đo để xem thông số và hỏi tư vấn</p>
+            </div>
+            <div class="filter-tabs" role="tablist" aria-label="Lọc theo hãng và nhu cầu đo">
+              <button type="button" class="chip active" data-filter="all">Tất cả</button>
+              <button type="button" class="chip" data-filter="chcnav">CHCNAV</button>
+              <button type="button" class="chip" data-filter="infipax">Infipax</button>
+              <button type="button" class="chip" data-filter="open-field">Đo đồng thoáng</button>
+              <button type="button" class="chip" data-filter="canopy">Đo tán cây / AR</button>
+              <button type="button" class="chip" data-filter="laser">Đo Laser</button>
+              <button type="button" class="chip" data-filter="lidar">LiDAR &amp; Đo sâu</button>
+            </div>
+          </div>
+
+          <div id="product-grid" class="cards"></div>
+
+          <!-- Quick Comparison Table -->
+          <div class="compare-box">
+            <div class="compare-head">
+              <h3>Bảng đối chiếu thông số 6 dòng máy RTK hay được hỏi</h3>
+              <span>Tham khảo nhanh theo đúng môi trường đo thực địa</span>
+            </div>
+            <div class="compare-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Dòng máy</th>
+                    <th>Thế mạnh thực địa</th>
+                    <th>Thông số nổi bật</th>
+                    <th>Hỏi tư vấn</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>CHCNAV i73+</strong></td>
+                    <td>Đo địa chính, đồng thoáng, Base/Rover</td>
+                    <td>0,73 kg · UHF thu phát · Rover đến 24 giờ</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="CHCNAV i73+">Tư vấn</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>CHCNAV i89</strong></td>
+                    <td>Khu dân cư, ngõ hẹp, dựng mô hình 3D</td>
+                    <td>750 g · 2 Camera · Tỷ lệ fix 96% · Sạc nhanh 3 giờ</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="CHCNAV i89">Tư vấn</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>CHCNAV i93</strong></td>
+                    <td>Đo tán cây, không cần trạm Base (PointSky)</td>
+                    <td>1892 kênh · 2 Camera · 4G + UHF · Rover đến 34 giờ</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="CHCNAV i93">Tư vấn</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>CHCNAV i85</strong></td>
+                    <td>Đo điểm khó tiếp cận bằng tia laser</td>
+                    <td>Laser xanh lá · Camera 8 MP · PointSky · 800 g</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="CHCNAV i85">Tư vấn</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Infipax Altus M8</strong></td>
+                    <td>Đo laser tầm xa &amp; bù nghiêng góc lớn</td>
+                    <td>Laser xa 70 m · Bù nghiêng 120° · Pin 13.600 mAh · IP68</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="Infipax Altus M8">Tư vấn</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>CHCNAV ViLi i100</strong></td>
+                    <td>Đo đào đắp &amp; mất tín hiệu vệ tinh</td>
+                    <td>LiDAR 860.000 điểm/s · Camera tele 8 MP · 5 cm khi mất GNSS</td>
+                    <td><button type="button" class="btn btn-ghost btn-sm" data-quote="CHCNAV ViLi i100">Tư vấn</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SEO FAQ -->
       <section id="hoi-dap" class="section">
         <div class="container">
           <div class="section-head">
             <div>
               <h2>Câu hỏi thường gặp về RTK CENTER</h2>
-              <p>Thông tin nhanh dành cho anh em kỹ thuật trắc địa và khách hàng tìm mua thiết bị</p>
+              <p>Giải đáp nhanh dành cho anh em kỹ thuật trắc địa và người tìm hiểu thiết bị</p>
             </div>
           </div>
 
           <div class="faq-list">
             <details class="faq-item" open>
-              <summary>RTK CENTER cung cấp những thiết bị trắc địa nào?</summary>
+              <summary>RTK CENTER chia sẻ những nội dung và tiện ích trắc địa nào?</summary>
               <p>
-                RTK CENTER tổng hợp và phân phối 144+ thiết bị từ 31 thương hiệu gồm máy GNSS RTK
-                (CHCNAV i93, i89, i85, i83, i76, i73+, Infipax Altus M8, Vega R5, Titan L80), LiDAR
-                SLAM RS7, LiDAR gắn drone AlphaAir 6, máy đo sâu D390, toàn đạc, thủy bình và phụ kiện
-                chính hãng.
+                RTK CENTER chia sẻ kinh nghiệm đo GNSS RTK thực địa, cách khắc phục lỗi CORS âm tọa
+                độ Y hoặc lệch cao độ, hướng dẫn 7 tham số VN-2000, kèm công cụ miễn phí như quy đổi
+                m² sang sào/mẫu/công, đổi độ thập phân sang độ° phút' giây" và lệnh LISP CAD.
               </p>
             </details>
             <details class="faq-item">
-              <summary>Làm sao để nhận báo giá máy RTK nhanh chóng?</summary>
+              <summary>Liên hệ hỏi tư vấn kỹ thuật hoặc tham khảo cấu hình máy RTK CENTER qua đâu?</summary>
               <p>
-                Bạn chỉ cần gọi Hotline <strong>0812 581 333</strong> hoặc nhắn trực tiếp qua Zalo
-                <strong>0868 458 693</strong> để nhận báo giá theo nhu cầu công trình và khu vực đo.
+                Bạn có thể gọi trực tiếp Hotline <strong>0812 581 333</strong> hoặc nhắn Zalo
+                <strong>0868 458 693</strong> (7:30 – 17:00 hàng ngày) để trao đổi kỹ thuật và
+                tham khảo cấu hình máy phù hợp công trình.
               </p>
             </details>
             <details class="faq-item">
-              <summary>Các tiện ích trắc địa trên RTK CENTER có miễn phí không?</summary>
+              <summary>Các tiện ích và bài hướng dẫn trên RTK CENTER có miễn phí không?</summary>
               <p>
-                Có. Toàn bộ tiện ích như tính 7 tham số VN-2000, tra kinh tuyến trục 34/63/64 tỉnh,
-                đổi tọa độ sang Google Maps, tính khối lượng nhanh hay lệnh LISP KML cho CAD đều mở
-                miễn phí cho người dùng.
+                Có. Toàn bộ bài viết, công cụ tính toán và bộ tiện ích trên RTK CENTER đều mở miễn
+                phí, truy cập thẳng không cần đăng ký tài khoản hay xác nhận cookie.
               </p>
             </details>
           </div>
@@ -640,16 +770,16 @@
           <div>
             <h4>RTK CENTER</h4>
             <p>
-              Nền tảng thông tin thiết bị trắc địa chính hãng &amp; tiện ích kỹ thuật miễn phí dành
-              cho kỹ sư đo đạc trên toàn quốc.
+              Trang chia sẻ kiến thức trắc địa, xử lý lỗi đo đạc, tiện ích tính toán miễn phí và
+              tư vấn kỹ thuật chọn máy dành cho kỹ sư đo đạc trên toàn quốc.
             </p>
             <p>
-              Trang giới thiệu thông tin &amp; chuyển tiếp liên hệ trực tiếp — không dùng cookie,
+              Trang chỉ chia sẻ thông tin &amp; hỗ trợ tư vấn trực tiếp — không sử dụng cookie,
               không thu thập hay lưu trữ dữ liệu cá nhân trên trình duyệt.
             </p>
           </div>
           <div>
-            <h4>Liên hệ nhanh</h4>
+            <h4>Hỗ trợ &amp; tư vấn</h4>
             <ul>
               <li><a href="tel:0812581333">Hotline: 0812 581 333</a></li>
               <li>
@@ -667,10 +797,10 @@
           <div>
             <h4>Truy cập nhanh</h4>
             <ul>
-              <li><a href="https://rtkcenter.pages.dev/" target="_blank" rel="noopener">Trang chính RTK CENTER</a></li>
-              <li><a href="#san-pham">Máy RTK được hỏi nhiều</a></li>
-              <li><a href="#tien-ich">Bộ tiện ích trắc địa miễn phí</a></li>
               <li><a href="#kien-thuc">Bài chia sẻ kỹ thuật trắc địa</a></li>
+              <li><a href="#tien-ich">Công cụ &amp; tiện ích miễn phí</a></li>
+              <li><a href="#san-pham">Tham khảo thông số máy RTK</a></li>
+              <li><a href="https://rtkcenter.pages.dev/" target="_blank" rel="noopener">Trang chính RTK CENTER</a></li>
             </ul>
           </div>
         </div>
@@ -693,19 +823,19 @@
       </a>
     </div>
 
-    <!-- Quote Modal -->
+    <!-- Consultation Modal -->
     <div id="quote-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
       <div class="modal">
         <div class="modal-head">
-          <h3 id="modal-product-title">Nhận tư vấn &amp; báo giá</h3>
+          <h3 id="modal-product-title">Hỏi tư vấn kỹ thuật</h3>
           <button type="button" class="modal-close" data-close-modal aria-label="Đóng">×</button>
         </div>
         <p>
-          Kết nối trực tiếp với kỹ thuật viên <strong>RTK CENTER</strong> để nhận báo giá tốt và
-          video test máy thực tế:
+          Kết nối trực tiếp với kỹ thuật viên <strong>RTK CENTER</strong> để trao đổi cách đo,
+          xử lý lỗi hiện trường hoặc tham khảo cấu hình máy phù hợp công trình:
         </p>
         <div class="modal-actions">
-          <a class="btn btn-main" href="tel:0812581333">Gọi ngay: 0812 581 333</a>
+          <a class="btn btn-main" href="tel:0812581333">Gọi tư vấn: 0812 581 333</a>
           <a
             id="modal-zalo-link"
             class="btn btn-ok"
